@@ -1,52 +1,136 @@
-<!doctype html>
-<html>
-  <head>
-    <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
-    <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
-    <meta name="apple-mobile-web-app-title" content="Naswih" />
-    <link rel="manifest" href="/favicon/site.webmanifest" />
-    <meta charset="UTF-8" />
-    <title>Naswih Abdurahiman</title>
 
-    <meta name="viewport" content="width=device-width">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+  <link rel="shortcut icon" href="/favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="/favicon/site.webmanifest">
 
-    <style>
-      html, body {
-        position: relative;
-        height: 100%;
-        margin: 0;
-        padding: 0;
-      }
-      main {
-        position: relative;
-        top: 40%;
-        transform: translateY(-50%);
-        text-align: center;
-      }
+  <!-- Meta -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="apple-mobile-web-app-title" content="Naswih">
 
-      h1 {
-        margin: 0;
-        display: inline;
-      }
+  <title>Naswih Abdurahiman</title>
 
-      a, a:visited {
-        color: inherit;
-        text-decoration: none;
+  <!-- Styles -->
+  <style>
+    html, body {
+      position: relative;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: Arial, sans-serif;
+    }
+
+    main {
+      position: relative;
+      top: 40%;
+      transform: translateY(-50%);
+      text-align: center;
+    }
+
+    h1 {
+      margin: 0;
+      display: inline;
+    }
+
+    a, a:visited {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Swipe-up arrow */
+    .swipe-area {
+      position: fixed;
+      bottom: 35px;
+      left: 0;
+      width: 100%;
+      text-align: center;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .arrow {
+      font-size: 28px;
+      color: #888;
+      font-weight: normal;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Main Content -->
+  <main>
+    <h1>
+      <a href="https://www.linkedin.com/in/naswih" title="Naswih Abdurahiman">
+        Naswih Abdurahiman
+      </a>
+    </h1>
+
+    <br>
+
+    <a href="mailto:hi@naswih.com" title="hi@naswih.com">
+      hi@naswih.com
+    </a>
+
+    <br>
+
+    <a href="tel:+96898399467" title="+968 98399467">
+      +968 98399467
+    </a>
+  </main>
+
+  <!-- Swipe-up Arrow -->
+  <div class="swipe-area" id="swipeArea">
+    <div class="arrow">⌃</div>
+  </div>
+
+  <!-- Redirect Script -->
+  <script>
+    // Destination URL
+    const redirectURL = "https://www.linkedin.com/in/naswih/";
+
+    // Redirect Function
+    function redirect() {
+      window.location.href = redirectURL;
+    }
+
+    // Swipe-up Detection
+    let startY = 0;
+
+    document.addEventListener("touchstart", function(e) {
+      startY = e.touches[0].clientY;
+    }, { passive: true });
+
+    document.addEventListener("touchend", function(e) {
+      const endY = e.changedTouches[0].clientY;
+
+      if (startY - endY > 60) {
+        redirect();
       }
-      a:hover {
-        text-decoration: underline;
+    }, { passive: true });
+
+    // Arrow Click
+    document.getElementById("swipeArea")
+      .addEventListener("click", redirect);
+
+    // Desktop Scroll Detection
+    window.addEventListener("wheel", function(e) {
+      if (e.deltaY > 30) {
+        redirect();
       }
-    </style>
-  </head>
-  <body>
-    <main>
-      <h1><a href="https://www.linkedin.com/in/naswih" title="Naswih Abdurahiman">Naswih Abdurahiman</a></h1>
-      <br>
-      <a href="mailto:hi@naswih.com" title="hi@naswih.com">hi@naswih.com</a>
-      <br>
-      <a href="tel:+96898399467" title="+968 98399467">+968 98399467</a>
-    </main>
-  </body>
+    }, { passive: true });
+  </script>
+
+</body>
 </html>
