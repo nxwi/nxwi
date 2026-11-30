@@ -12,4 +12,4 @@ Currently learning, experimenting, and getting back to building things.
 
 **Let's connect!**
 
-[LinkedIn](https://www.linkedin.com/in/naswih/) · [Portfolio](https://naswih.netlify.app/) · [Email](mailto:naswihabd@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/naswih/) · [Portfolio](https://naswih.com) · [Email](mailto:naswihabd@gmail.com)
