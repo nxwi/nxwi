@@ -15,4 +15,4 @@
 
 **Let's connect!**
 
-[Portfolio](https://naswih.com) · [Résumé](https://naswih.com/Naswih-Abdurahiman-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/naswih/) · [Email](mailto:hi@naswih.com)
+[Portfolio](https://naswih.com) · [Résumé](https://docs.google.com/document/d/1VzuMSxsDxiYRBxHFXKxJvgJrHWAYMdF86edz10goLEc/export?format=pdf) · [LinkedIn](https://www.linkedin.com/in/naswih/) · [Email](mailto:hi@naswih.com)
