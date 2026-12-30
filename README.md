@@ -1,6 +1,6 @@
 # Hey, I'm Naswih 👋
 
-**IT Support & Infrastructure Engineer** in Barka, Oman 🌍
+**IT Support Engineer · Networking & IT Infrastructure** in Barka, Oman 🌍
 
 3+ years supporting retail IT operations and delivering network installations across healthcare, hospitality and education. Currently IT Support Engineer at Nesto Group.
 
@@ -15,4 +15,4 @@
 
 **Let's connect!**
 
-[Portfolio](https://naswih.com) · [Résumé](https://docs.google.com/document/d/1VzuMSxsDxiYRBxHFXKxJvgJrHWAYMdF86edz10goLEc/export?format=pdf) · [LinkedIn](https://www.linkedin.com/in/naswih/) · [Email](mailto:hi@naswih.com)
+[Portfolio](https://naswih.com) · [Résumé](https://naswih.com/Resume%20-%20Naswih%20Abdurahiman.pdf) · [LinkedIn](https://www.linkedin.com/in/naswih/) · [Email](mailto:hi@naswih.com)
