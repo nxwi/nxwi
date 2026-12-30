@@ -46,7 +46,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="/styles.css?v=2">
+  <link rel="stylesheet" href="/styles.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -57,7 +57,7 @@
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav id="nav" class="nav" aria-label="Primary">
         <a href="#experience">Experience</a>
-        <a href="#project">Project</a>
+        <a href="#project">Projects</a>
         <a href="#skills">Skills</a>
         <a href="#about">About</a>
         <a href="#contact">Contact</a>
@@ -69,6 +69,7 @@
     <section id="top" class="hero">
       <div class="container hero-grid">
         <div>
+          <img class="avatar" src="/photo.jpg" alt="Portrait of Naswih Abdurahiman" width="112" height="112">
           <p class="eyebrow">IT Support &amp; Infrastructure Engineer</p>
           <h1>Naswih Abdurahiman</h1>
           <p class="lead">I keep stores, networks and the devices on them running. 3+ years across retail IT operations and network installations for healthcare, hospitality and education.</p>
@@ -118,7 +119,7 @@
               <h3>IT Support Engineer <span>· Nesto Group</span></h3>
               <ul class="bullets">
                 <li>Manage daily IT operations: POS terminals, computers, printers, weighing scales, price checkers, CCTV and network infrastructure.</li>
-                <li>Configure and maintain Aruba access points, including SSIDs, MAC filtering and staff network access.</li>
+                <li>Configure and maintain Aruba 505 access points, including SSIDs, MAC filtering and staff network access.</li>
                 <li>Troubleshoot network connectivity and Wi-Fi coverage issues to keep store operations reliable.</li>
                 <li>Monitor server jobs for price updates and transaction transfers to head office; support POS updates.</li>
                 <li>Provide remote support to two additional stores using AnyDesk and Windows Remote Desktop.</li>
@@ -159,13 +160,26 @@
               <ul class="tags"><li>Windows</li><li>macOS</li><li>Linux</li><li>Remote support</li></ul>
             </div>
           </li>
+          <li class="job">
+            <div class="job-meta">
+              <p class="job-date">Jul 2021 – Dec 2021</p>
+              <p>Kochi, India</p>
+            </div>
+            <div>
+              <h3>New Initiative Intern <span>· TinkerHub Foundation</span></h3>
+              <ul class="bullets">
+                <li>Researched new technologies and trends and presented the findings.</li>
+                <li>Planned and tracked projects from start to completion, working with technical and non-technical stakeholders.</li>
+              </ul>
+            </div>
+          </li>
         </ol>
       </div>
     </section>
 
     <section id="project" class="section">
       <div class="container">
-        <h2><span>//</span> Featured project</h2>
+        <h2><span>//</span> Projects</h2>
         <div class="project">
           <div>
             <h3>Hospital infrastructure deployment</h3>
@@ -179,6 +193,29 @@
             <li>Floor 6</li><li>Floor 5</li><li>Floor 4</li><li>Floor 3</li><li>Floor 2</li><li>Floor 1</li>
             <li class="basement">Basement 1</li><li class="basement">Basement 2</li>
           </ol>
+        </div>
+
+        <div class="cards side-projects">
+          <article class="card">
+            <h3>VacBot</h3>
+            <p>Discord bot, built with others, that checked CoWIN vaccination slots by pincode and sent daily availability alerts. May – Jun 2021.</p>
+            <ul class="tags"><li>Discord bot</li><li>CoWIN</li></ul>
+          </article>
+          <article class="card">
+            <h3>Muffin vs Chihuahua</h3>
+            <p>Image classifier using a convolutional neural network.</p>
+            <ul class="tags"><li>CNN</li><li>Image classification</li></ul>
+          </article>
+          <article class="card">
+            <h3>Travel insurance prediction</h3>
+            <p>Machine learning model that predicts travel insurance outcomes.</p>
+            <ul class="tags"><li>Machine learning</li></ul>
+          </article>
+          <article class="card">
+            <h3>Welcome Bot</h3>
+            <p>Discord bot that sends welcome messages to new members.</p>
+            <ul class="tags"><li>Discord bot</li></ul>
+          </article>
         </div>
       </div>
     </section>
@@ -217,24 +254,35 @@
 
     <section id="about" class="section">
       <div class="container">
-        <h2><span>//</span> Education, leadership &amp; awards</h2>
+        <h2><span>//</span> Education, certifications &amp; community</h2>
         <div class="cards">
           <article class="card">
             <h3>Education</h3>
             <p class="item-title">BSc Computer Science</p>
             <p>SAFI Institute of Advanced Study (SIAS), Kerala, India · Nov 2024</p>
+            <h3 class="sub">Certifications</h3>
+            <p class="item-title">Data Science: ML, AI, Power BI &amp; AWS</p>
+            <p>Luminar Technolab · May 2024</p>
+            <p class="item-title"><a class="text-link" href="https://www.hackerrank.com/certificates/b56fa98c9352" target="_blank" rel="noopener noreferrer">Python (Basic) ↗</a></p>
+            <p>HackerRank · Oct 2023</p>
           </article>
           <article class="card">
-            <h3>Leadership</h3>
-            <p class="item-title">Convener &amp; Technical Lead, TECHSIAS</p>
-            <p>2021–2023 · Led technical projects and student hackathons.</p>
+            <h3>Community leadership</h3>
+            <p class="item-title">Convener, TECHSIAS</p>
+            <p>May 2022 – Aug 2023 · Ran technical events and hackathons, secured sponsorships and grew the community by 20%.</p>
             <p class="item-title">Chief Technology Officer, IEDC SIAS</p>
-            <p>2022–2023 · Supported technical strategy and student IoT projects.</p>
+            <p>Mar 2022 – Aug 2023 · Guided student ventures and IoT projects; ran tech workshops.</p>
+            <p class="item-title">Creative Lead, TinkerHub SIAS</p>
+            <p>May 2021 – May 2022 · Led creative direction and content.</p>
+            <p class="item-title">Technical Lead, TECHSIAS</p>
+            <p>Jan 2021 – May 2022 · Supported members with their technical projects.</p>
           </article>
           <article class="card">
             <h3>Awards</h3>
-            <p class="item-title">2× winner, Meta Spark AR Effects Awards</p>
-            <p>Playtime and Worlds categories.</p>
+            <p class="item-title">Meta Spark Worlds AR Effects winner</p>
+            <p>Meta · Jul 2022</p>
+            <p class="item-title">Meta Spark Playtime AR Effects winner</p>
+            <p>Meta · May 2022</p>
             <h3 class="sub">Languages</h3>
             <p>English (full professional)<br>Malayalam (native)<br>Arabic (elementary)</p>
           </article>

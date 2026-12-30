@@ -9,6 +9,8 @@
 📹 **Surveillance:** IP cameras · NVR/DVR · Honeywell · Dahua  
 🔧 **Tools:** Python · Git · Cisco Packet Tracer
 
+🎓 BSc Computer Science · HackerRank Python (Basic) · Data Science (Luminar Technolab)
+
 🏆 2× Meta Spark AR Effects Award Winner (Playtime and Worlds)
 
 **Let's connect!**
