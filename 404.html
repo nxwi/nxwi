@@ -2,13 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Redirecting...</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Page not found — Naswih Abdurahiman</title>
+  <link rel="stylesheet" href="/styles.css?v=2">
   <script>
+    // Old clean URLs such as /contact go to the matching section.
     (function () {
-      var path = window.location.pathname || '/';
-      window.location.replace('/#' + path);
+      var key = location.pathname.split('/')[1];
+      var map = { work: 'experience', experience: 'experience', about: 'about', contact: 'contact' };
+      if (map[key]) location.replace('/#' + map[key]);
     })();
   </script>
 </head>
-<body></body>
+<body>
+  <main class="container section">
+    <p class="eyebrow">404</p>
+    <h1>Page not found</h1>
+    <div class="actions"><a class="btn btn-primary" href="/">Back to home</a></div>
+  </main>
+</body>
 </html>

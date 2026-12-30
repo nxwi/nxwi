@@ -1,15 +1,16 @@
 # Hey, I'm Naswih 👋
 
-IT Support & Network Engineering enthusiast based in Oman 🌍
+**IT Support & Infrastructure Engineer** in Barka, Oman 🌍
 
-I enjoy troubleshooting, exploring technology, connecting systems, and figuring out how things work behind the scenes.
+3+ years supporting retail IT operations and delivering network installations across healthcare, hospitality and education. Currently IT Support Engineer at Nesto Group.
 
-🔧 Networking · Linux · Infrastructure · Automation · Cloud
+🌐 **Networking:** Cisco · Aruba · Ubiquiti · Fortinet · Sophos · TP-Link Omada  
+🖥️ **Systems:** Windows · macOS · Linux  
+📹 **Surveillance:** IP cameras · NVR/DVR · Honeywell · Dahua  
+🔧 **Tools:** Python · Git · Cisco Packet Tracer
 
-🏆 2× Meta Spark AR Effects Award Winner
-
-Currently learning, experimenting, and getting back to building things.
+🏆 2× Meta Spark AR Effects Award Winner (Playtime and Worlds)
 
 **Let's connect!**
 
-[LinkedIn](https://www.linkedin.com/in/naswih/) · [Portfolio](https://naswih.com) · [Email](mailto:hi@naswih.com)
+[Portfolio](https://naswih.com) · [Résumé](https://naswih.com/Naswih-Abdurahiman-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/naswih/) · [Email](mailto:hi@naswih.com)
